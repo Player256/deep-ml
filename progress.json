@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T12:20:39.271Z",
+  "generated_at": "2026-12-01T03:06:22.293Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -244,6 +244,19 @@
       "path": "math/0066-online-softmax-running-max-and-correction",
       "first_solved_at": "2026-11-17T12:20:38.306Z",
       "last_pushed_at": "2026-11-17T12:20:38.306Z"
+    },
+    "intuition:how-many-typos": {
+      "kind": "intuition",
+      "id": "how-many-typos",
+      "title": "How many typos?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/how-many-typos",
+      "path": "intuition/how-many-typos-how-many-typos",
+      "first_solved_at": "2026-12-01T03:06:21.592Z",
+      "last_pushed_at": "2026-12-01T03:06:21.592Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
