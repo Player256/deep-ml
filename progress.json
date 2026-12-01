@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:55:17.475Z",
+  "generated_at": "2026-12-01T04:13:57.602Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -283,6 +283,19 @@
       "last_pushed_at": "2026-12-01T03:55:13.008Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:tenth-mention": {
+      "kind": "intuition",
+      "id": "tenth-mention",
+      "title": "The tenth mention",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/tenth-mention",
+      "path": "intuition/tenth-mention-the-tenth-mention",
+      "first_solved_at": "2026-12-01T04:13:56.953Z",
+      "last_pushed_at": "2026-12-01T04:13:56.953Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
