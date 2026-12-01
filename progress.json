@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:06:22.293Z",
+  "generated_at": "2026-12-01T03:36:44.148Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -257,6 +257,19 @@
       "last_pushed_at": "2026-12-01T03:06:21.592Z",
       "language": "python",
       "lines": 18
+    },
+    "intuition:colors-into-numbers": {
+      "kind": "intuition",
+      "id": "colors-into-numbers",
+      "title": "Colors into numbers",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/colors-into-numbers",
+      "path": "intuition/colors-into-numbers-colors-into-numbers",
+      "first_solved_at": "2026-12-01T03:36:43.430Z",
+      "last_pushed_at": "2026-12-01T03:36:43.430Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
