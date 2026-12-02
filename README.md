@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 1 problems · 0 labs · 21 math · 11 intuition
+**34** solved · 1 problems · 0 labs · 21 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-01 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-02 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-01 | [solution](intuition/which-words-matter-which-words-matter) |
+| [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-02 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
 
