@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 1 problems · 0 labs · 21 math · 13 intuition
+**36** solved · 1 problems · 0 labs · 21 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-02 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-01 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-01 | [solution](intuition/tenth-mention-the-tenth-mention) |
+| [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-02 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-02 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-01 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-02 | [solution](intuition/yes-or-no-yes-or-no-chances) |
