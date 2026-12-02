@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**31** solved · 1 problems · 0 labs · 21 math · 9 intuition
+**32** solved · 1 problems · 0 labs · 21 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-01 | [solution](intuition/how-many-typos-how-many-typos) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-01 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-01 | [solution](intuition/king-minus-man-king-man-woman) |
+| [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-02 | [solution](intuition/leave-room-leave-room) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-02 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-01 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-01 | [solution](intuition/tenth-mention-the-tenth-mention) |
