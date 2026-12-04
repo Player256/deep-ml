@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:59:10.098Z",
+  "generated_at": "2026-12-04T14:19:58.531Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -489,6 +489,19 @@
       "path": "intuition/how-many-tables-stay-empty-how-many-tables-stay-empty",
       "first_solved_at": "2026-12-04T13:59:09.157Z",
       "last_pushed_at": "2026-12-04T13:59:09.157Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:collect-them-all": {
+      "kind": "intuition",
+      "id": "collect-them-all",
+      "title": "Collect them all",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/collect-them-all",
+      "path": "intuition/collect-them-all-collect-them-all",
+      "first_solved_at": "2026-12-04T14:19:57.401Z",
+      "last_pushed_at": "2026-12-04T14:19:57.401Z",
       "language": "python",
       "lines": 11
     }
