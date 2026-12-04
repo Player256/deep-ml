@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 1 problems · 0 labs · 21 math · 20 intuition
+**43** solved · 1 problems · 0 labs · 21 math · 21 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -57,6 +57,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-02 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-04 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-02 | [solution](intuition/scores-into-chances-scores-into-chances) |
+| [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-04 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-02 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-01 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-01 | [solution](intuition/tenth-mention-the-tenth-mention) |
