@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 1 problems · 0 labs · 22 math · 23 intuition
+**47** solved · 1 problems · 0 labs · 23 math · 23 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Arithmetic Intensity of Matmul vs Decode Attention](https://www.deep-ml.com/math-problems/63) | medium | 2026-11-02 | [solution](math/0063-arithmetic-intensity-of-matmul-vs-decode-attention) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-10-31 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Convolution Arithmetic and Parameter Sharing](https://www.deep-ml.com/math-problems/116) | medium | 2026-10-31 | [solution](math/0116-convolution-arithmetic-and-parameter-sharing) |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-09 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-10-31 | [solution](math/0002-multivariate-calculus) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-10-31 | [solution](math/0003-neural-network-derivatives) |
 | [Online Softmax: Running Max and Correction](https://www.deep-ml.com/math-problems/66) | medium | 2026-11-17 | [solution](math/0066-online-softmax-running-max-and-correction) |
