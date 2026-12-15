@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:35:51.328Z",
+  "generated_at": "2026-12-15T07:22:32.360Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -565,6 +565,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-09T13:35:50.014Z",
       "last_pushed_at": "2026-12-09T13:35:50.014Z"
+    },
+    "lab:9": {
+      "kind": "lab",
+      "id": "9",
+      "title": "Design Your Own Activation Function",
+      "difficulty": "easy",
+      "category": "Activation Functions",
+      "url": "https://www.deep-ml.com/labs/9",
+      "path": "labs/0009-design-your-own-activation-function",
+      "first_solved_at": "2026-12-15T07:22:31.661Z",
+      "last_pushed_at": "2026-12-15T07:22:31.661Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
