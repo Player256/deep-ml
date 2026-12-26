@@ -1,0 +1,4 @@
+def average_wait(gaps):
+    # gaps: the minutes between one bus and the next, through the day, e.g. [5, 15] (a numpy array)
+    # return how long a passenger who turns up at a random moment waits for the next bus, on average, in minutes
+    return sum(gap**2 for gap in gaps) / (2 * sum(gaps))

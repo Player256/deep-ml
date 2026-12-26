@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:23:21.255Z",
+  "generated_at": "2026-12-26T12:29:10.414Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -617,6 +617,19 @@
       "last_pushed_at": "2026-12-26T12:23:20.442Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:the-bus-you-wait-for": {
+      "kind": "intuition",
+      "id": "the-bus-you-wait-for",
+      "title": "The bus you wait for",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/the-bus-you-wait-for",
+      "path": "intuition/the-bus-you-wait-for-the-bus-you-wait-for",
+      "first_solved_at": "2026-12-26T12:29:09.664Z",
+      "last_pushed_at": "2026-12-26T12:29:09.664Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
