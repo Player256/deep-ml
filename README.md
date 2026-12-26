@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**58** solved · 1 problems · 1 labs · 23 math · 33 intuition
+**59** solved · 1 problems · 1 labs · 23 math · 34 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-26 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-09 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-26 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |
+| [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-26 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-01 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-26 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-02 | [solution](intuition/yes-or-no-yes-or-no-chances) |
