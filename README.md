@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**49** solved · 1 problems · 1 labs · 23 math · 24 intuition
+**50** solved · 1 problems · 1 labs · 23 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -53,6 +53,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-04 | [solution](intuition/both-lights-green-both-lights-green) |
+| [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-26 | [solution](intuition/calls-per-minute-calls-per-minute) |
 | [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-04 | [solution](intuition/collect-them-all-collect-them-all) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-01 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-02 | [solution](intuition/temperature-confident-or-cautious) |

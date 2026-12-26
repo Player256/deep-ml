@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:06:27.978Z",
+  "generated_at": "2026-12-26T12:20:24.956Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -591,6 +591,19 @@
       "last_pushed_at": "2026-12-26T12:06:27.025Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:calls-per-minute": {
+      "kind": "intuition",
+      "id": "calls-per-minute",
+      "title": "Calls per minute",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/calls-per-minute",
+      "path": "intuition/calls-per-minute-calls-per-minute",
+      "first_solved_at": "2026-12-26T12:20:24.205Z",
+      "last_pushed_at": "2026-12-26T12:20:24.205Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
