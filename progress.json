@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:48:43.147Z",
+  "generated_at": "2026-12-26T13:49:25.494Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -810,6 +810,19 @@
       "path": "intuition/how-confused-how-confused-is-the-model",
       "first_solved_at": "2026-12-26T13:48:42.165Z",
       "last_pushed_at": "2026-12-26T13:48:42.165Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:never-say-never": {
+      "kind": "intuition",
+      "id": "never-say-never",
+      "title": "Never say never",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/never-say-never",
+      "path": "intuition/never-say-never-never-say-never",
+      "first_solved_at": "2026-12-26T13:49:24.722Z",
+      "last_pushed_at": "2026-12-26T13:49:24.722Z",
       "language": "python",
       "lines": 8
     }
