@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:29:10.414Z",
+  "generated_at": "2026-12-26T12:38:21.514Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -630,6 +630,19 @@
       "last_pushed_at": "2026-12-26T12:29:09.664Z",
       "language": "python",
       "lines": 5
+    },
+    "intuition:why-sums-look-like-bells": {
+      "kind": "intuition",
+      "id": "why-sums-look-like-bells",
+      "title": "Why sums look like bells",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/why-sums-look-like-bells",
+      "path": "intuition/why-sums-look-like-bells-why-sums-look-like-bells",
+      "first_solved_at": "2026-12-26T12:38:20.811Z",
+      "last_pushed_at": "2026-12-26T12:38:20.811Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
