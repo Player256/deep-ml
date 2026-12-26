@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 1 problems · 1 labs · 23 math · 31 intuition
+**57** solved · 1 problems · 1 labs · 23 math · 32 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-02 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-26 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-01 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
+| [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-26 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-01 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-02 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Two pizza shops](https://www.deep-ml.com/intuition/two-pizza-shops) | easy | 2026-12-02 | [solution](intuition/two-pizza-shops-two-pizza-shops) |
