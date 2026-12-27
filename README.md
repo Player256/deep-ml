@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 1 problems · 1 labs · 23 math · 47 intuition
+**73** solved · 1 problems · 1 labs · 23 math · 48 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Confident or cautious](https://www.deep-ml.com/intuition/temperature) | easy | 2026-12-02 | [solution](intuition/temperature-confident-or-cautious) |
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-02 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-26 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
+| [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-27 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-26 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-26 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-04 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
