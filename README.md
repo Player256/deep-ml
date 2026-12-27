@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**73** solved · 1 problems · 1 labs · 23 math · 48 intuition
+**74** solved · 1 problems · 1 labs · 23 math · 49 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -75,6 +75,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-02 | [solution](intuition/leave-room-leave-room) |
 | [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-08 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-26 | [solution](intuition/never-say-never-never-say-never) |
+| [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-27 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-26 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-02 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-04 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
