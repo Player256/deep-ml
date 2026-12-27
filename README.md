@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 1 problems · 1 labs · 23 math · 42 intuition
+**68** solved · 1 problems · 1 labs · 23 math · 43 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-01 | [solution](intuition/how-many-typos-how-many-typos) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-01 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-26 | [solution](intuition/how-surprising-how-surprising) |
+| [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-27 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-26 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-01 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-02 | [solution](intuition/leave-room-leave-room) |
