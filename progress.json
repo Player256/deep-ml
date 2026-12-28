@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:44:12.086Z",
+  "generated_at": "2026-12-28T12:47:55.847Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -1098,6 +1098,19 @@
       "last_pushed_at": "2026-12-28T12:44:11.285Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:same-step-smaller-batches": {
+      "kind": "intuition",
+      "id": "same-step-smaller-batches",
+      "title": "Same step, smaller batches",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/same-step-smaller-batches",
+      "path": "intuition/same-step-smaller-batches-same-step-smaller-batches",
+      "first_solved_at": "2026-12-28T12:47:54.977Z",
+      "last_pushed_at": "2026-12-28T12:47:54.977Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
