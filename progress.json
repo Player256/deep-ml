@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:24:51.597Z",
+  "generated_at": "2026-12-28T07:35:22.684Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -1018,6 +1018,19 @@
       "path": "intuition/line-of-best-fit-through-the-cloud",
       "first_solved_at": "2026-12-28T07:24:50.666Z",
       "last_pushed_at": "2026-12-28T07:24:50.666Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:shrink-toward-zero": {
+      "kind": "intuition",
+      "id": "shrink-toward-zero",
+      "title": "Shrink toward zero",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/shrink-toward-zero",
+      "path": "intuition/shrink-toward-zero-shrink-toward-zero",
+      "first_solved_at": "2026-12-28T07:35:21.603Z",
+      "last_pushed_at": "2026-12-28T07:35:21.603Z",
       "language": "python",
       "lines": 8
     }
