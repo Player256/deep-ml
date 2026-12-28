@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 1 problems · 1 labs · 23 math · 59 intuition
+**85** solved · 1 problems · 1 labs · 23 math · 60 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -89,6 +89,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score a forecaster](https://www.deep-ml.com/intuition/score-a-forecaster) | easy | 2026-12-26 | [solution](intuition/score-a-forecaster-score-a-forecaster) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-02 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-28 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
+| [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-28 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-04 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-02 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-26 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
