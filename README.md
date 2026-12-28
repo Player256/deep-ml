@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 1 problems · 1 labs · 23 math · 54 intuition
+**80** solved · 1 problems · 1 labs · 23 math · 55 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Cut the long tail](https://www.deep-ml.com/intuition/cut-the-long-tail) | easy | 2026-12-02 | [solution](intuition/cut-the-long-tail-cut-the-long-tail) |
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-26 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-27 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
+| [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-28 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-27 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-27 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-26 | [solution](intuition/how-confused-how-confused-is-the-model) |

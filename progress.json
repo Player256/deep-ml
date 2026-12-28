@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:59:53.662Z",
+  "generated_at": "2026-12-28T06:27:11.869Z",
   "items": {
     "problem:1214": {
       "kind": "problem",
@@ -981,6 +981,19 @@
       "last_pushed_at": "2026-12-28T05:59:52.773Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:fix-the-last-ones-mistakes": {
+      "kind": "intuition",
+      "id": "fix-the-last-ones-mistakes",
+      "title": "Fix the last one’s mistakes",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes",
+      "path": "intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes",
+      "first_solved_at": "2026-12-28T06:27:11.157Z",
+      "last_pushed_at": "2026-12-28T06:27:11.157Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
